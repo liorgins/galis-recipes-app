@@ -1,6 +1,6 @@
 {
   "expo": {
-    "name": "galis-recipes",
+    "name": "המתכונים של גליס",
     "slug": "galis-recipes",
     "version": "1.0.0",
     "orientation": "portrait",
@@ -8,10 +8,15 @@
     "scheme": "galisrecipes",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
+    "locales": {
+      "he": "./localization/translations/he.json"
+    },
     "ios": {
+      "bundleIdentifier": "com.liorgins.galisrecipes",
       "supportsTablet": true
     },
     "android": {
+      "package": "com.liorgins.galisrecipes",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -43,6 +48,21 @@
     "experiments": {
       "typedRoutes": true,
       "reactCompiler": true
-    }
+    },
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "dfe35215-75cb-42b2-98d7-e9b27418cb36"
+      },
+      "atlas": {
+        "appId": "your-atlas-app-id",
+        "clusterName": "your-cluster-name",
+        "databaseName": "galis-recipes"
+      },
+      "api": {
+        "baseUrl": "http://192.168.1.73:3002/api"
+      }
+    },
+    "owner": "liorgins"
   }
 }

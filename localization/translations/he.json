@@ -1,0 +1,113 @@
+{
+  "common": {
+    "save": "שמור",
+    "cancel": "ביטול",
+    "delete": "מחק",
+    "edit": "ערוך",
+    "back": "חזור",
+    "add": "הוסף",
+    "search": "חיפוש",
+    "all": "הכל",
+    "clear": "נקה מסננים",
+    "loading": "טוען...",
+    "error": "שגיאה",
+    "success": "הצלחה",
+    "about": "אודות"
+  },
+  "navigation": {
+    "myRecipes": "המתכונים שלי",
+    "addRecipe": "הוסף מתכון",
+    "editRecipe": "ערוך מתכון",
+    "recipe": "מתכון"
+  },
+  "recipe": {
+    "title": "שם המתכון",
+    "description": "תיאור",
+    "ingredients": "מרכיבים",
+    "instructions": "הוראות הכנה",
+    "prepTime": "זמן הכנה",
+    "cookTime": "זמן בישול",
+    "totalTime": "זמן כולל",
+    "servings": "מנות",
+    "difficulty": "רמת קושי",
+    "category": "קטגוריה",
+    "tags": "תגיות",
+    "notes": "הערות",
+    "rating": "דירוג",
+    "minutes": "דקות",
+    "hour": "שעה",
+    "hours": "שעות",
+    "created": "נוצר",
+    "updated": "עודכן"
+  },
+  "difficulty": {
+    "easy": "קל",
+    "medium": "בינוני",
+    "hard": "קשה"
+  },
+  "categories": {
+    "breakfast": "ארוחת בוקר",
+    "lunch": "ארוחת צהריים",
+    "dinner": "ארוחת ערב",
+    "dessert": "קינוח",
+    "snacks": "חטיפים",
+    "beverages": "משקאות"
+  },
+  "tags": {
+    "vegetarian": "צמחוני",
+    "vegan": "טבעוני",
+    "glutenFree": "ללא גלוטן",
+    "dairyFree": "ללא חלב",
+    "quick": "מהיר",
+    "healthy": "בריא",
+    "comfortFood": "אוכל נחמה",
+    "spicy": "חריף",
+    "lowCarb": "דל פחמימות",
+    "highProtein": "עשיר בחלבון"
+  },
+  "placeholders": {
+    "searchRecipes": "חפש מתכונים, מרכיבים, תגיות...",
+    "recipeTitle": "הכנס שם מתכון",
+    "recipeDescription": "תאר את המתכון שלך",
+    "ingredient": "מרכיב",
+    "instruction": "שלב",
+    "prepTimeMinutes": "30",
+    "cookTimeMinutes": "45",
+    "servingsCount": "4",
+    "ratingValue": "5",
+    "additionalNotes": "הערות או טיפים נוספים..."
+  },
+  "messages": {
+    "noRecipes": "אין עדיין מתכונים. הוסף את המתכון הראשון שלך!",
+    "noMatchingRecipes": "אין מתכונים התואמים למסננים שלך.",
+    "recipeNotFound": "המתכון לא נמצא",
+    "loadingRecipes": "טוען מתכונים...",
+    "loadingRecipe": "טוען מתכון...",
+    "recipeSaved": "המתכון נשמר בהצלחה!",
+    "recipeUpdated": "המתכון עודכן בהצלחה!",
+    "failedToLoadRecipes": "נכשל בטעינת המתכונים",
+    "failedToLoadRecipe": "נכשל בטעינת המתכון",
+    "failedToSaveRecipe": "נכשל בשמירת המתכון",
+    "failedToDeleteRecipe": "נכשל במחיקת המתכון",
+    "failedToLoadData": "נכשל בטעינת הנתונים"
+  },
+  "validation": {
+    "enterRecipeTitle": "אנא הכנס שם מתכון",
+    "enterRecipeDescription": "אנא הכנס תיאור מתכון",
+    "addAtLeastOneIngredient": "אנא הוסף לפחות מרכיב אחד",
+    "addAtLeastOneInstruction": "אנא הוסף לפחות הוראה אחת",
+    "enterValidPrepTime": "אנא הכנס זמן הכנה תקין",
+    "enterValidCookTime": "אנא הכנס זמן בישול תקין",
+    "enterValidServings": "אנא הכנס מספר מנות תקין",
+    "selectCategory": "אנא בחר קטגוריה",
+    "ratingBetween1And5": "הדירוג חייב להיות בין 1 ל-5"
+  },
+  "confirmations": {
+    "deleteRecipe": "מחק מתכון",
+    "deleteRecipeMessage": "האם אתה בטוח שברצונך למחוק את המתכון הזה?",
+    "saving": "שומר..."
+  },
+  "settings": {
+    "appInfo": "מידע על האפליקציה"
+  }
+}
